@@ -1,4 +1,6 @@
-# ASMR Farmer Simulator — A cosy farm built for sound and touch
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Asmr Farmer banner" width="100%">
+</p>
 
 ASMR Farmer Simulator is a cosy top-down tile farming prototype built around satisfying taps. A blob farmer walks to the plot you tap, with a small action queue, or you work directly with the tool menu: till, seed, water, harvest, clear.
 
