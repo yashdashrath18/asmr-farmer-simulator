@@ -29,3 +29,7 @@ Built by Yash Dashrath, Pune, India.
 - Email: yashdashrath18@gmail.com
 - LinkedIn: https://www.linkedin.com/in/yash-dashrath
 - Yash MediaWorks: https://www.linkedin.com/company/yashmediaworks/
+
+## Dev log
+
+- 2026-12-26: Save/load hardening. Corrupt or future-version saves are backed up before a fresh farm starts, saved animals, orders, settings, plots, stats and visit dates are clamped to valid ranges, missing coins fall back to the starter balance, and save failures now surface instead of failing silently. Sanitize tests added (21/21, typecheck clean). Phone test pending.
